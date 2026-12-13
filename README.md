@@ -5,10 +5,6 @@ Desktop tool for Windows that renames every file in a folder in sequence, using 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
 
-<!-- Add a screenshot of the window here:
-<p align="center"><img src="docs/screenshot.png" alt="File Renamer window" width="420"></p>
--->
-
 ## Features
 
 - Simple graphical interface: pick the folder, type the base name, click to rename
